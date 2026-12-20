@@ -1,0 +1,17 @@
+{
+  "dataset": "modelnet40_ply_hdf5_2048",
+  "sha256": {
+    "ply_data_test0.h5": "fb1631826ff4102aac03ee8a59ed309f8ce839a210b6da1a40a2e4d45bba9d56",
+    "ply_data_test1.h5": "dc002c8e9e168cedd22afbdfa8f1fae19d0f2fafb6efa993e4c88fbcaee8f353"
+  },
+  "test_classes": [20, 39],
+  "objects": 1266,
+  "seeds": [122011, 132011, 142011],
+  "test_offset": 1000000,
+  "retentions": [40, 50, 60, 70, 80],
+  "noise_sigma": 0.01,
+  "noise_clip": 0.05,
+  "max_rotation_deg": 20.0,
+  "max_translation": 0.08,
+  "warmups": 4
+}

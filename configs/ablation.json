@@ -1,0 +1,15 @@
+{
+  "retentions": [40, 70],
+  "variants": {
+    "core": "Forward fit",
+    "space": "Gated forward fit",
+    "bidir": "Midpoint",
+    "joint": "Gated midpoint",
+    "hard30": "Fallback (rho < 0.30)",
+    "hard50": "Fallback (rho < 0.50)",
+    "v1": "Damped midpoint",
+    "fast": "Full method"
+  },
+  "timing_trials": 100,
+  "timing_order_seed": 26490
+}

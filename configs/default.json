@@ -1,0 +1,8 @@
+{
+  "spatial_gate": 1.25,
+  "support_threshold": 0.50,
+  "tolerance": 0.025,
+  "normal_neighbors": 16,
+  "nu_begin_k": 1.0,
+  "nu_end_k": 1.0
+}
